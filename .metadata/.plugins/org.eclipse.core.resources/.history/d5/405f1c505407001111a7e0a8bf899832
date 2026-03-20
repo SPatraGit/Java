@@ -1,0 +1,21 @@
+package com.method;
+import java.util.Scanner;
+
+public class GrossSalary {
+	public static int da() {
+		return 0;
+	}
+	public static int hra() {
+		return 0;
+	}
+	public static int grossSalary() {
+		return 0;
+	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter basic salary: ");
+		bs
+	}
+
+}

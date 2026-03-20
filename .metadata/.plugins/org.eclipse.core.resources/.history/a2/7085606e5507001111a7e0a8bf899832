@@ -1,0 +1,36 @@
+package com.method;
+import java.util.Scanner;
+
+public class GrossSalary {
+	public static double daCalculate(int bs, int d) {
+		double da = bs*(d/100);
+		System.out.println(da);
+		return da;
+	}
+	public static double hraCalculate(int bs, int h) {
+		double hra = bs*(h/100);
+		System.out.println(hra);
+		return hra;
+	}
+	public static double grossSalary(int bs, double da, double hra) {
+		double gs = bs + da + hra;
+		return gs;
+	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter basic salary: ");
+		int bs = sc.nextInt();
+		System.out.println("Enter DA (%): ");
+		int d = sc.nextInt();
+		System.out.println("Enter HRA (%): ");
+		int h = sc.nextInt();
+		
+		double da = daCalculate(bs, d);
+		double hra = hraCalculate(bs, h);
+		double gs = grossSalary(bs, da, hra);
+		
+		System.out.println("Gross salary is "+gs);
+	}
+
+}

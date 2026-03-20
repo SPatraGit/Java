@@ -1,0 +1,24 @@
+package com.loops;
+
+import java.util.Scanner;
+
+public class NeonNumber {
+	public static void main(String[] args) {
+		double rem=0, res = 0;
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter the number: ");
+		int n = sc.nextInt();
+		
+		int num = n;
+		
+		double sq = Math.pow(n, 2);
+		
+		while(sq>0) {
+			rem = sq%10;
+			sq = sq/10;
+			res = res + rem;
+		}
+		System.out.println(rem);
+	}
+}

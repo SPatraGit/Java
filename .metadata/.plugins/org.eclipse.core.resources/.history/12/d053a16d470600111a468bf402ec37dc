@@ -1,0 +1,18 @@
+package com.basic;
+import java.util.*;
+public class Rectangle {
+	public static void main(String[] args) {
+		Scanner sc =  new Scanner(System.in);
+		
+		System.out.print("Enter length: ");
+		System.out.print("Enter width: ");
+		int l = sc.nextInt();
+		int w = sc.nextInt();
+		
+		int a = l*w;
+		int p = 2*(l+w);
+		
+		System.out.print("Rectangle area is "+a);
+		System.out.print("Rectangle perimeter is "+p);
+		}
+}
